@@ -1,0 +1,1 @@
+Open Screen Sharing does not collect or upload any information.
